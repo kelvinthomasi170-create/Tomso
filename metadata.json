@@ -1,0 +1,8 @@
+{
+  "name": "Remix TOMSO",
+  "description": "Soko la kitaifa la chakula Tanzania — Chakula Chako, Soko Moja. National food marketplace connecting farmers, suppliers, delivery agents, and customers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

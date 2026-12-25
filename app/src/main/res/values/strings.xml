@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TOMSO</string>
+    <string name="brand_slogan">Chakula Chako, Soko Moja.</string>
+    <string name="search_hint_sw">Unatafuta nini leo?</string>
+    <string name="search_hint_en">What are you looking for today?</string>
+    <string name="nav_home_sw">Mwanzo</string>
+    <string name="nav_products_sw">Bidhaa</string>
+    <string name="nav_orders_sw">Oda</string>
+    <string name="nav_favorites_sw">Vipendwa</string>
+    <string name="nav_account_sw">Akaunti</string>
+    <string name="demo_mode_notice">DEMO MODE — Hifadhi ya ndani (Room SQLite). Hakuna malipo halisi.</string>
+</resources>
